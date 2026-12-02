@@ -19,7 +19,7 @@
 | 两个圆润的音，第二声更高。 | 三下短敲，高低相间。 | 三组双音，中间各留一拍空隙。 |
 | [▶ 听双音 · 1.20 秒](https://cdn.jsdelivr.net/gh/kianbqh/WeChatChime@main/docs/listen/soft.wav) | [▶ 听木音 · 1.10 秒](https://cdn.jsdelivr.net/gh/kianbqh/WeChatChime@main/docs/listen/wood.wav) | [▶ 听连响 · 2.80 秒](https://cdn.jsdelivr.net/gh/kianbqh/WeChatChime@main/docs/listen/urgent.wav) |
 
-这三段 WAV 直接出自应用的[内置合成器](src/Core.cs)。也可以从仓库下载[双音](docs/listen/soft.wav?raw=1)、[木音](docs/listen/wood.wav?raw=1)和[连响](docs/listen/urgent.wav?raw=1)。
+这三段 WAV 直接出自应用的[内置合成器](src/Core.cs)。GitHub 也提供原始音频文件：[双音](https://raw.githubusercontent.com/kianbqh/WeChatChime/main/docs/listen/soft.wav)、[木音](https://raw.githubusercontent.com/kianbqh/WeChatChime/main/docs/listen/wood.wav)和[连响](https://raw.githubusercontent.com/kianbqh/WeChatChime/main/docs/listen/urgent.wav)。
 
 ## 简单几件事，做得顺手
 
