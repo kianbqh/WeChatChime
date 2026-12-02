@@ -10,6 +10,17 @@
 
 *界面预览使用演示联系人。*
 
+## 先听听，你会给谁选哪一种？
+
+![三种内置音效的实际波形。轻柔双音响两下，轻敲木音有三次短促的敲击，醒目连响分成三组，接近三秒。三行使用相同的时间和振幅刻度。](docs/listen/three-chimes.png)
+
+| 轻柔双音 | 轻敲木音 | 醒目连响 |
+| :--- | :--- | :--- |
+| 两个圆润的音，第二声更高。 | 三下短敲，高低相间。 | 三组双音，中间各留一拍空隙。 |
+| [▶ 听双音 · 1.20 秒](https://cdn.jsdelivr.net/gh/kianbqh/WeChatChime@main/docs/listen/soft.wav) | [▶ 听木音 · 1.10 秒](https://cdn.jsdelivr.net/gh/kianbqh/WeChatChime@main/docs/listen/wood.wav) | [▶ 听连响 · 2.80 秒](https://cdn.jsdelivr.net/gh/kianbqh/WeChatChime@main/docs/listen/urgent.wav) |
+
+这三段 WAV 直接出自应用的[内置合成器](src/Core.cs)。也可以从仓库下载[双音](docs/listen/soft.wav?raw=1)、[木音](docs/listen/wood.wav?raw=1)和[连响](docs/listen/urgent.wav?raw=1)。
+
 ## 简单几件事，做得顺手
 
 - **专属提示音**：为每位重点联系人单独设置声音，随时试听或暂停。
